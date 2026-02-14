@@ -4,24 +4,22 @@ This repo contains the config of my minecraft server.
 
 ## Server
 The server implementation is papermc (see https://papermc.io/).
-I use a script to keep papermc uptodate (https://github.com/OwenCochell/PaperMC-Update/tree/master).
 
 ## Hosting
 The server is hosted for free in the orcale cloud (see https://blogs.oracle.com/developers/how-to-setup-and-run-a-free-minecraft-server-in-the-cloud).
 
-## Repository Content
-### maintenance scripts
+## Maintenance scripts
 In the maintenance folder there are scripts that automate 
-* server updates
-* plugin updates
-* backups
+* server updates - I use the script by @OwenCochell to keep papermc uptodate (https://github.com/OwenCochell/PaperMC-Update/tree/master).
+* plugin updates 
+* backups  
 
 #### Crontab for scheduling
 Those scripts are run on a crontab schedule (see https://webdock.io/en/docs/how-guides/system-maintenance/how-configure-crontab-linux):
 
-0 2 * * * /opt/papermc/maintenance/backup.sh
-0 0 1 * * /opt/papermc/maintenance/monthly_backup.sh
-0 3 * * * /opt/papermc/maintenance/update_server.sh
+    0 2 * * * /opt/papermc/maintenance/backup.sh
+    0 0 1 * * /opt/papermc/maintenance/monthly_backup.sh
+    0 3 * * * /opt/papermc/maintenance/update_server.sh
 
 ## Plugins
 In the plugins folder are the configs for all plugins. 
